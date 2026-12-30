@@ -316,21 +316,31 @@ The EICAR website provided the standalone and compressed antivirus test files th
 
 This resource helped me understand how to retrieve and filter Windows event logs using PowerShell. The Get-WinEvent command was particularly useful when comparing the events recorded locally on ad01 with the events that appeared in Wazuh. 
 
-![1. PowerShell Quick Scan results](images/1. PowerShell Quick Scan results.png)
+1. PowerShell Quick Scan results
+![1. PowerShell Quick Scan results](images/1.PowerShell-Quick-Scan-results.png)
 
-![2. Initial Wazuh search](images/2. Initial Wazuh search.png)
+2. Initial Wazuh search
+![2. Initial Wazuh search](images/2.Initial-Wazuh-search.png)
 
-![3. Corrected Wazuh search](images/3. Corrected Wazuh search.png)
+3. Corrected Wazuh search
+![3. Corrected Wazuh search](images/3.Corrected-Wazuh-search.png)
 
-![1. Baseline Wazuh endpoint ad01](images/1. Baseline Wazuh endpoint — ad01.png)
+1. Baseline Wazuh endpoint--ad01
+![1. Baseline Wazuh endpoint ad01](images/1.Baseline-Wazuh-endpoint-ad01.png)
 
-![2. Existing Windows event channels](images/2. Existing Windows event channels.png)
+2. Existing Windows event channels
+![2. Existing Windows event channels](images/2.Existing-Windows-event-channels.png)
 
-![3. Missing Windows Defender configuration](images/3. Missing Windows Defender configuration.png)
+3. Missing Windows Defender configuration
+![3. Missing Windows Defender configuration](images/3.Missing-Windows-Defender-configuration.png)
 
-![4. Microsoft Defender service and event channel status](images/4. Microsoft Defender service and event channel status.png)
+4. Microsoft Defender service and event channel status
+![4. Microsoft Defender service and event channel status](images/4.Microsoft-Defender-service-and-event-channel-status.png)
 
-![1. PowerShell detection and remediation results](images/1. PowerShell detection and remediation results.png)
+1. PowerShell detection and remediation results
+![1. PowerShell detection and remediation results](images/1.PowerShell-detection-and-remediation-results.png)
 
-![2. Verification in Wazuh](images/2. Verification in Wazuh.png)
+2. Verification in Wazuh
+![2. Verification in Wazuh](images/2.Verification-in-Wazuh.png)
+
 Verified that Wazuh received the Windows Defender remediation event. The event ID and threat name matched the information recorded locally on ad01, confirming that the new log source was working.
