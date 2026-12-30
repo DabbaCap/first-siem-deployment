@@ -325,7 +325,7 @@ This resource helped me understand how to retrieve and filter Windows event logs
 3. Corrected Wazuh search
 ![3. Corrected Wazuh search](images/3.Corrected-Wazuh-search.png)
 
-1. Baseline Wazuh endpoint--ad01
+1. Baseline Wazuh endpoint ad01
 ![1. Baseline Wazuh endpoint ad01](images/1.Baseline-Wazuh-endpoint-ad01.png)
 
 2. Existing Windows event channels
